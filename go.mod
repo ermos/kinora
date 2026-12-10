@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/jackc/pgx/v5 v5.11.0
 	golang.org/x/crypto v0.57.0
-	golang.org/x/sync v0.23.0
+	golang.org/x/sync v0.25.0
 	modernc.org/sqlite v1.60.1
 )
 
