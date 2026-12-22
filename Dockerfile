@@ -21,5 +21,5 @@ COPY --from=build /kinora /usr/local/bin/kinora
 USER kinora
 ENV ADDR=:8080
 EXPOSE 8080
-HEALTHCHECK CMD wget -qO- http://localhost:8080/api/v1/setup >/dev/null || exit 1
+HEALTHCHECK CMD wget -qO- http://localhost:8080/api/v1/instance >/dev/null || exit 1
 ENTRYPOINT ["kinora"]
